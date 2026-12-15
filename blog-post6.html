@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="android-chrome-512x512.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <title>Choosing the Right Tools for Your Web Project | JEMARS</title>
+  </head>
+  <body class="min-h-screen flex flex-col bg-white text-slate-900">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+      <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-3">
+        <a href="index.html" class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-slate-900">
+          <img src="bria-rmbg3-cutout.png" alt="JEMARS Studio Logo" class="h-15 w-auto rounded object-contain" />
+
+        </a>
+
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <a href="index.html" class="transition-colors hover:text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" aria-current="page" class="font-semibold text-violet-700 underline decoration-2 underline-offset-8">Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="portfolio.html" class="transition-colors hover:text-violet-700">Portfolio</a>
+          <a href="contact.html" class="transition-colors hover:text-violet-700">Contact</a>
+        </nav>
+
+        <button
+          id="hamburger"
+          type="button"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+          class="md:hidden cursor-pointer text-2xl text-slate-700 transition-colors hover:text-violet-700 focus:outline-none"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+        <nav aria-label="Mobile Navigation" class="flex flex-col px-6 py-4 gap-3 text-sm font-medium text-slate-600">
+          <a href="index.html" class="transition-colors hover:text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" aria-current="page" class="font-semibold text-violet-700">Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="portfolio.html" class="transition-colors hover:text-violet-700">Portfolio</a>
+          <a href="contact.html" class="transition-colors hover:text-violet-700">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-3xl w-full mx-auto px-6 py-16">
+      <article>
+        <header class="mb-12">
+          <a href="blog.html" class="text-sm font-semibold text-violet-700 hover:underline mb-4 inline-block">&larr; Back to Blog</a>
+          <p class="text-sm font-semibold tracking-wide text-violet-700 uppercase mb-3">Tools</p>
+          <h1 class="text-4xl font-extrabold tracking-tight text-slate-900 mb-4 leading-tight">Choosing the Right Tools for Your Web Project</h1>
+          <p class="text-lg text-slate-500 leading-relaxed mb-4">A small, thoughtful toolkit can help you build and maintain a better website.</p>
+          <p class="text-sm text-slate-400">By JEMARS &middot; March 28, 2026 &middot; 4 min read</p>
+        </header>
+
+        <div class="space-y-6 text-base leading-relaxed text-slate-700">
+          <p>There are many tools available for web development, but using more tools does not always make a project better. Choose tools that solve real problems and fit the way your team works.</p>
+
+          <h2 class="text-2xl font-bold text-slate-900 mt-10 mb-4">Start with Your Needs</h2>
+          <p>Think about what the project requires. A small website may only need a code editor, version control, and a simple way to publish. Larger projects may benefit from tools for testing, design, or collaboration.</p>
+
+          <h2 class="text-2xl font-bold text-slate-900 mt-10 mb-4">Keep the Toolkit Simple</h2>
+          <p>Prefer tools that are easy to learn, reliable, and well supported. Avoid adding a tool unless its value is clear, since every extra dependency can take time to configure and maintain.</p>
+
+          <h2 class="text-2xl font-bold text-slate-900 mt-10 mb-4">Review as You Go</h2>
+          <p>As your project changes, check whether your tools are still helping. Keep what works, remove what adds unnecessary complexity, and make sure your setup is easy for others to use.</p>
+
+          <p>The best toolkit is not the biggest one. It is the set of tools that helps you do the work clearly and reliably.</p>
+        </div>
+      </article>
+    </main>
+
+
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

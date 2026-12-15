@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="android-chrome-512x512.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <title>JEMARS Studio — Digital Design &amp; Web Development</title>
+    <meta
+      name="description"
+      content="JEMARS Studio crafts modern, fast-loading websites and memorable brand identities for ambitious brands."
+    />
+  </head>
+  <body class="min-h-screen flex flex-col bg-white text-slate-900">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+      <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-3">
+        <a href="index.html" class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-slate-900">
+          <img src="bria-rmbg3-cutout.png" alt="JEMARS Studio Logo" class="h-15 w-auto rounded object-contain" />
+
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <a href="index.html" aria-current="page" class="font-semibold text-violet-700 underline decoration-2 underline-offset-8">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" class="transition-colors hover:text-violet-700">Blog</a>
+          <a href="#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="contact.html" class="transition-colors hover:text-violet-700">Contact</a>
+          <a href="portfolio.html" class="transition-colors hover:text-violet-700">Portfolio</a>
+        </nav>
+
+        <button
+          id="hamburger"
+          type="button"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+          class="md:hidden cursor-pointer text-2xl text-slate-700 transition-colors hover:text-violet-700 focus:outline-none"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+        <nav aria-label="Mobile Navigation" class="flex flex-col px-6 py-4 gap-3 text-sm font-medium text-slate-600">
+          <a href="index.html" aria-current="page" class="font-semibold text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" class="transition-colors hover:text-violet-700">Blog</a>
+          <a href="#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="about.html#contact" class="transition-colors hover:text-violet-700">Contact</a>
+           <a href="portfolio.html" class="transition-colors hover:text-violet-700">portfolio</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="brand-hero min-h-[85vh] flex items-center justify-center px-6 py-20">
+        <div class="max-w-3xl text-center">
+          <p class="text-xs font-bold uppercase tracking-widest text-violet-700 mb-4">
+            Design &bull; Development &bull; Branding 
+          </p>
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight text-violet-950 mb-6">
+            We Build Digital Experiences
+          </h1>
+          <p class="text-base sm:text-lg md:text-xl text-slate-600 mb-10 max-w-xl mx-auto leading-relaxed">
+            JEMARS Studio crafts modern websites and digital products for ambitious brands.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a
+              href="about.html#contact"
+              class="w-full sm:w-auto inline-block bg-brand-500 hover:bg-brand-600 text-white font-semibold py-3.5 px-8 rounded-xl shadow-sm transition-colors duration-200"
+            >
+              Start a Project
+            </a>
+            <a
+              href="blog.html"
+              class="w-full sm:w-auto inline-block border border-slate-300 hover:border-violet-600 text-slate-700 hover:text-violet-700 font-semibold py-3.5 px-8 rounded-xl transition-colors duration-200"
+            >
+              Read Our Blog
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="py-20 px-6 bg-white scroll-mt-16">
+        <div class="max-w-6xl mx-auto">
+          <h2 class="text-3xl font-bold text-center text-slate-900 mb-4">What We Do</h2>
+          <p class="text-slate-600 text-center max-w-xl mx-auto mb-12">
+            We help ambitious brands build modern digital experiences.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200/70 hover:border-violet-300 transition-colors">
+              <div class="text-3xl mb-4" aria-hidden="true">🎨</div>
+              <h3 class="text-lg font-bold text-slate-900 mb-2">Web Design</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Beautiful, responsive interfaces designed for clarity and conversion.
+              </p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200/70 hover:border-violet-300 transition-colors">
+              <div class="text-3xl mb-4" aria-hidden="true">⚙️</div>
+              <h3 class="text-lg font-bold text-slate-900 mb-2">Development</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Robust front-end and back-end solutions built for speed and scale.
+              </p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200/70 hover:border-violet-300 transition-colors">
+              <div class="text-3xl mb-4" aria-hidden="true">✨</div>
+              <h3 class="text-lg font-bold text-slate-900 mb-2">Branding</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Memorable visual identities and voices that tell your story.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section class="py-20 px-6 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-6xl mx-auto">
+          <h2 class="text-3xl font-bold text-center text-slate-900 mb-12">What Clients Say</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <blockquote class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm flex flex-col justify-between">
+              <p class="text-slate-600 italic mb-6 leading-relaxed">
+                "JEMARS transformed our online presence and doubled our inbound inquiries."
+              </p>
+              <footer class="text-sm font-semibold text-slate-900">
+                Sarah K. &mdash; <span class="font-normal text-slate-500">Startup Founder</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm flex flex-col justify-between">
+              <p class="text-slate-600 italic mb-6 leading-relaxed">
+                "Fast, professional, and pixel-perfect across every screen size."
+              </p>
+              <footer class="text-sm font-semibold text-slate-900">
+                James L. &mdash; <span class="font-normal text-slate-500">Product Manager</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm flex flex-col justify-between">
+              <p class="text-slate-600 italic mb-6 leading-relaxed">
+                "The best digital studio we have worked with from strategy to launch."
+              </p>
+              <footer class="text-sm font-semibold text-slate-900">
+                Amara O. &mdash; <span class="font-normal text-slate-500">Marketing Lead</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+
+<button id="back-to-top" class="hidden fixed bottom-6 right-6 p-4 rounded-full bg-violet-500 dark:bg-violet-600 text-white shadow-lg hover:bg-violet-5 00  transition-colors">  ↑ </button>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+  <body>
+    
+
+
+
+</html>

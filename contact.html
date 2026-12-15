@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="android-chrome-512x512.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <title>Contact — JEMARS Studio</title>
+    <meta
+      name="description"
+      content="Get in touch with JEMARS Studio to start your next web design, development, or branding project."
+    />
+  </head>
+  <body class="min-h-screen flex flex-col bg-white text-slate-900">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+      <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-3">
+     <a href="index.html" class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-slate-900">
+          <img src="bria-rmbg3-cutout.png" alt="JEMARS Studio Logo" class="h-15 w-auto rounded object-contain" />
+
+        </a>
+
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <a href="index.html" class="transition-colors hover:text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" class="transition-colors hover:text-violet-700">Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="portfolio.html" class="transition-colors hover:text-violet-700">Portfolio</a>
+          <a href="contact.html" aria-current="page" class="font-semibold text-violet-700 underline decoration-2 underline-offset-8">Contact</a>
+        </nav>
+
+        <button
+          id="hamburger"
+          type="button"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+          class="md:hidden cursor-pointer text-2xl text-slate-700 transition-colors hover:text-violet-700 focus:outline-none"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+        <nav aria-label="Mobile Navigation" class="flex flex-col px-6 py-4 gap-3 text-sm font-medium text-slate-600">
+          <a href="index.html" class="transition-colors hover:text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" class="transition-colors hover:text-violet-700">Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="portfolio.html" class="transition-colors hover:text-violet-700">Portfolio</a>
+          <a href="contact.html" aria-current="page" class="font-semibold text-violet-700">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-6 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <!-- Left: Contact Info -->
+        <div class="space-y-6">
+          <p class="text-xs font-bold uppercase tracking-widest text-violet-700">Contact Us</p>
+          <h1 class="text-3xl font-bold text-slate-900">Let's Work Together</h1>
+          <p class="text-slate-600 leading-relaxed">
+            Tell us about your project. We'll get back to you within 24 hours.
+          </p>
+          <div class="space-y-4 text-sm text-slate-600">
+            <p class="flex items-start gap-3">
+              <span class="text-lg" aria-hidden="true">📍</span> 123 Design Street, Creative City
+            </p>
+            <p class="flex items-start gap-3">
+              <span class="text-lg" aria-hidden="true">📞</span> +1 (555) 123-4567
+            </p>
+            <p class="flex items-start gap-3">
+              <span class="text-lg" aria-hidden="true">✉️</span> hello@jemars.studio
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Multi-Step Form -->
+        <div class="bg-slate-50/70 p-6 sm:p-8 rounded-2xl border border-slate-200/80">
+          <!-- Step Indicator -->
+          <div class="mb-8">
+            <div class="flex justify-between text-xs font-semibold text-slate-400 mb-2">
+              <span class="text-violet-700" id="step-label">Step 1 of 3</span>
+            </div>
+            <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+              <div
+                id="progress-bar"
+                class="h-full bg-violet-600 rounded-full transition-all duration-300"
+                style="width: 33%"
+              ></div>
+            </div>
+          </div>
+
+          <form id="multi-step-form">
+            <!-- Step 1: Your Info -->
+            <div class="form-step space-y-4" data-step="0">
+              <h2 class="text-xl font-bold text-slate-900 mb-4">Your Info</h2>
+              <div>
+                <label for="f-name" class="block text-sm font-medium text-slate-700 mb-1">Full Name</label>
+                <input
+                  type="text"
+                  id="f-name"
+                  class="input-field w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-violet-600 focus:outline-none focus:ring-2 focus:ring-violet-600/20"
+                  required
+                  placeholder="Jane Doe"
+                />
+              </div>
+              <div>
+                <label for="f-email" class="block text-sm font-medium text-slate-700 mb-1">Email</label>
+                <input
+                  type="email"
+                  id="f-email"
+                  class="input-field w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-violet-600 focus:outline-none focus:ring-2 focus:ring-violet-600/20"
+                  required
+                  placeholder="jane@example.com"
+                />
+              </div>
+            </div>
+
+            <!-- Step 2: Project Details -->
+            <div class="form-step space-y-4 hidden" data-step="1">
+              <h2 class="text-xl font-bold text-slate-900 mb-4">Project Details</h2>
+              <div>
+                <label for="f-type" class="block text-sm font-medium text-slate-700 mb-1">Project Type</label>
+                <select
+                  id="f-type"
+                  class="input-field w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-violet-600 focus:outline-none focus:ring-2 focus:ring-violet-600/20"
+                >
+                  <option>Website Design</option>
+                  <option>Web Development</option>
+                  <option>Branding</option>
+                </select>
+              </div>
+              <div>
+                <label for="f-budget" class="block text-sm font-medium text-slate-700 mb-1">Budget Range</label>
+                <select
+                  id="f-budget"
+                  class="input-field w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-violet-600 focus:outline-none focus:ring-2 focus:ring-violet-600/20"
+                >
+                  <option>Under $5,000</option>
+                  <option>$5,000 - $15,000</option>
+                  <option>Over $15,000</option>
+                </select>
+              </div>
+              <div>
+                <label for="f-message" class="block text-sm font-medium text-slate-700 mb-1">Tell Us More</label>
+                <textarea
+                  id="f-message"
+                  rows="3"
+                  class="input-field w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm resize-y focus:border-violet-600 focus:outline-none focus:ring-2 focus:ring-violet-600/20"
+                  placeholder="Describe your project..."
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- Step 3: Review -->
+            <div class="form-step hidden" data-step="2">
+              <h2 class="text-xl font-bold text-slate-900 mb-4">Review &amp; Submit</h2>
+              <p class="text-sm text-slate-600 mb-6">
+                Click "Submit" to send your inquiry. We'll respond within 24 hours.
+              </p>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="flex justify-between mt-8">
+              <button
+                type="button"
+                id="prev-btn"
+                class="btn btn-md btn-secondary hidden px-5 py-2.5 rounded-lg border border-slate-300 text-slate-700 hover:border-violet-600 hover:text-violet-700 font-semibold text-sm transition-colors cursor-pointer"
+              >
+                Back
+              </button>
+              <button
+                type="button"
+                id="next-btn"
+                class="btn btn-md btn-primary ml-auto px-6 py-2.5 rounded-lg bg-violet-600 hover:bg-violet-700 text-white font-semibold text-sm transition-colors cursor-pointer"
+              >
+                Next
+              </button>
+              <button
+                type="submit"
+                id="submit-btn"
+                class="btn btn-md btn-primary hidden px-6 py-2.5 rounded-lg bg-violet-600 hover:bg-violet-700 text-white font-semibold text-sm transition-colors cursor-pointer"
+              >
+                Submit
+              </button>
+            </div>
+          </form>
+
+          <!-- Success Message -->
+          <div
+            id="success-message"
+            class="hidden mt-6 p-4 bg-violet-50 border border-violet-200 rounded-lg text-violet-900 text-sm text-center font-medium"
+          >
+            ✓ Thank you! Your message has been sent.
+          </div>
+        </div>
+      </div>
+    </main>
+
+   
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

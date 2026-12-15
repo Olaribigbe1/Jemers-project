@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="android-chrome-512x512.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <title>Why Typography Matters More Than You Think | JEMARS</title>
+  </head>
+  <body class="min-h-screen flex flex-col bg-white text-slate-900">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+      <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-3">
+        <a href="index.html" class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-slate-900">
+          <img src="bria-rmbg3-cutout.png" alt="JEMARS Studio Logo" class="h-15 w-auto rounded object-contain" />
+
+        </a>
+
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <a href="index.html" class="transition-colors hover:text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" aria-current="page" class="font-semibold text-violet-700 underline decoration-2 underline-offset-8">Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="portfolio.html" class="transition-colors hover:text-violet-700">Portfolio</a>
+          <a href="contact.html" class="transition-colors hover:text-violet-700">Contact</a>
+        </nav>
+
+        <button
+          id="hamburger"
+          type="button"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+          class="md:hidden cursor-pointer text-2xl text-slate-700 transition-colors hover:text-violet-700 focus:outline-none"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+        <nav aria-label="Mobile Navigation" class="flex flex-col px-6 py-4 gap-3 text-sm font-medium text-slate-600">
+          <a href="index.html" class="transition-colors hover:text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" aria-current="page" class="font-semibold text-violet-700">Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="portfolio.html" class="transition-colors hover:text-violet-700">Portfolio</a>
+          <a href="contact.html" class="transition-colors hover:text-violet-700">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-3xl w-full mx-auto px-6 py-16">
+      <article>
+        <header class="mb-12">
+          <a href="blog.html" class="text-sm font-semibold text-violet-700 hover:underline mb-4 inline-block">&larr; Back to Blog</a>
+          <p class="text-sm font-semibold tracking-wide text-violet-700 uppercase mb-3">Design</p>
+          <h1 class="text-4xl font-extrabold tracking-tight text-slate-900 mb-4 leading-tight">Why Typography Matters More Than You Think</h1>
+          <p class="text-lg text-slate-500 leading-relaxed mb-4">Good typography is invisible. Bad typography is everywhere.</p>
+          <p class="text-sm text-slate-400">By Alex Rivera &middot; March 15, 2026 &middot; 5 min read</p>
+        </header>
+
+        <div class="space-y-6 text-base leading-relaxed text-slate-700">
+          <p>When most people think about web design, they think about color, layout, and imagery. Typography is often overlooked, but typography is the foundation of every interface. It is the primary way users consume content.</p>
+
+          <h2 class="text-2xl font-bold text-slate-900 mt-10 mb-4">The Invisible Craft</h2>
+          <p>Good typography does not announce itself. You do not notice when a line length is comfortable or when the line height makes reading effortless. You only notice when it is wrong.</p>
+
+          <blockquote class="border-l-4 border-violet-500 pl-6 italic text-lg text-slate-600 my-8">
+            "Typography is the craft of endowing human language with a durable visual form."
+            <footer class="text-sm text-slate-400 mt-2 not-italic">&mdash; Robert Bringhurst</footer>
+          </blockquote>
+
+          <h2 class="text-2xl font-bold text-slate-900 mt-10 mb-4">Practical Rules</h2>
+          <p>Keep your body text at 16px minimum. Limit line length to 65 characters. Use a line height of 1.5 to 1.7 for body text. Ensure sufficient contrast between text and background. These rules are not arbitrary—they are based on how the human eye reads.</p>
+
+          <p>Tailwind gives you the tools to apply these rules consistently. <code class="text-violet-700">max-w-prose</code> handles line length, <code class="text-violet-700">leading-relaxed</code> handles line height, and <code class="text-violet-700">text-slate-700</code> handles contrast. The rest is discipline.</p>
+        </div>
+      </article>
+    </main>
+
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

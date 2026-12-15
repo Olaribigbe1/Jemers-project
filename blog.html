@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="android-chrome-512x512.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <title>Blog — JEMARS Studio</title>
+    <meta
+      name="description"
+      content="Insights on web design, typography, branding, strategy, and modern web development from JEMARS Studio."
+    />
+  </head>
+
+  <body class="min-h-screen flex flex-col bg-white text-slate-900">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+      <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-3">
+        <a href="index.html" class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-slate-900">
+          <img src="bria-rmbg3-cutout.png" alt="JEMARS Studio Logo" class="h-15 w-auto rounded object-contain" />
+
+        </a>
+
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <a href="index.html" class="transition-colors hover:text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" aria-current="page" class="font-semibold text-violet-700 underline decoration-2 underline-offset-8">Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="portfolio.html" class="transition-colors hover:text-violet-700">Portfolio</a>
+          <a href="contact.html" class="transition-colors hover:text-violet-700">Contact</a>
+        </nav>
+
+        <button
+          id="hamburger"
+          type="button"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+          class="md:hidden cursor-pointer text-2xl text-slate-700 transition-colors hover:text-violet-700 focus:outline-none"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+        <nav aria-label="Mobile Navigation" class="flex flex-col px-6 py-4 gap-3 text-sm font-medium text-slate-600">
+          <a href="index.html" class="transition-colors hover:text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" aria-current="page" class="font-semibold text-violet-700">Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="portfolio.html" class="transition-colors hover:text-violet-700">Portfolio</a>
+          <a href="contact.html" class="transition-colors hover:text-violet-700">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="brand-hero-about py-16 px-6 text-center border-b border-slate-100">
+      <div class="max-w-3xl mx-auto">
+        <p class="text-xs font-bold uppercase tracking-widest text-violet-700 mb-3">
+          Journal &amp; Insights
+        </p>
+        <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-violet-950 mb-4">
+          The JEMARS Blog
+        </h1>
+        <p class="text-lg text-slate-600 max-w-xl mx-auto leading-relaxed">
+          Practical thoughts on design, typography, branding, and building fast web experiences.
+        </p>
+      </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-6 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Post 1 -->
+        <article class="card card-hover flex flex-col justify-between">
+          <div>
+            <span class="badge badge-purple mb-4">Design</span>
+            <h2 class="text-xl font-bold text-slate-900 mb-2">
+              <a href="blog-post.html" class="hover:text-violet-700 transition-colors">
+                Why Typography Matters More Than You Think
+              </a>
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Good typography is invisible. Discover practical rules for readable body copy, line height, and hierarchy.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+            <span>Saheed Ibrahim &middot; Mar 15, 2026</span>
+            <a href="blog-post.html" class="font-semibold text-violet-700 hover:underline">Read &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="card card-hover flex flex-col justify-between">
+          <div>
+            <span class="badge badge-purple mb-4">Design</span>
+            <h2 class="text-xl font-bold text-slate-900 mb-2">
+              <a href="blog-post2.html" class="hover:text-violet-700 transition-colors">
+                Typography Rules with Tailwind CSS
+              </a>
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              How to apply optimal line lengths, contrast, and rhythmic spacing consistently across modern web interfaces.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+            <span>Alex Rivera &middot; Mar 15, 2026</span>
+            <a href="blog-post2.html" class="font-semibold text-violet-700 hover:underline">Read &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="card card-hover flex flex-col justify-between">
+          <div>
+            <span class="badge badge-purple mb-4">Branding</span>
+            <h2 class="text-xl font-bold text-slate-900 mb-2">
+              <a href="blog-post3.html" class="hover:text-violet-700 transition-colors">
+                Building a Memorable Brand Identity
+              </a>
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              A strong brand goes beyond a logo—learn how consistent color, voice, and clarity build lasting trust.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+            <span>Marcus Vance &middot; Mar 22, 2026</span>
+            <a href="blog-post3.html" class="font-semibold text-violet-700 hover:underline">Read &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Post 4 -->
+        <article class="card card-hover flex flex-col justify-between">
+          <div>
+            <span class="badge badge-purple mb-4">Process</span>
+            <h2 class="text-xl font-bold text-slate-900 mb-2">
+              <a href="blog-post4.html" class="hover:text-violet-700 transition-colors">
+                A Simple Process for Building Better Websites
+              </a>
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Turn an ambitious idea into a fast, scalable website by starting with clear goals and iterative testing.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+            <span>JEMARS &middot; Mar 24, 2026</span>
+            <a href="blog-post4.html" class="font-semibold text-violet-700 hover:underline">Read &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Post 5 -->
+        <article class="card card-hover flex flex-col justify-between">
+          <div>
+            <span class="badge badge-purple mb-4">Strategy</span>
+            <h2 class="text-xl font-bold text-slate-900 mb-2">
+              <a href="blog-post5.html" class="hover:text-violet-700 transition-colors">
+                Building a Strategy That Works
+              </a>
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              How realistic audits, measurable targets, and focused execution keep digital products moving forward.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+            <span>JEMARS &middot; Mar 26, 2026</span>
+            <a href="blog-post5.html" class="font-semibold text-violet-700 hover:underline">Read &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Post 6 -->
+        <article class="card card-hover flex flex-col justify-between">
+          <div>
+            <span class="badge badge-purple mb-4">Tools</span>
+            <h2 class="text-xl font-bold text-slate-900 mb-2">
+              <a href="blog-post6.html" class="hover:text-violet-700 transition-colors">
+                Choosing the Right Tools for Your Web Project
+              </a>
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Why a lean, reliable toolkit beats bloated dependencies when shipping maintainable web applications.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+            <span>JEMARS &middot; Mar 28, 2026</span>
+            <a href="blog-post6.html" class="font-semibold text-violet-700 hover:underline">Read &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </main>
+
+  
+
+    <button
+      id="back-to-top"
+      type="button"
+      aria-label="Back to top"
+      class="hidden backToTop"
+    >
+      ↑
+    </button>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

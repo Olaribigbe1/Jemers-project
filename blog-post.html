@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Why Typography Matters | JEMERS</title>
+
+    <link href="/src/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-200">
+
+        <div class="flex items-center justify-between px-6 py-4 max-w-6xl mx-auto">
+
+             <a href="index.html" class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-slate-900">
+          <img src="bria-rmbg3-cutout.png" alt="JEMARS Studio Logo" class="h-15 w-auto rounded object-contain" />
+
+        </a>
+
+
+            <!-- Desktop Navigation -->
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+
+                <a href="index.html" class="hover:text-blue-600 transition-colors">
+                    Home
+                </a>
+
+                <a href="about.html" class="hover:text-blue-600 transition-colors">
+                    About
+                </a>
+
+                <a href="#services" class="hover:text-blue-600 transition-colors">
+                    Services
+                </a>
+
+                <a href="blog.html" class="hover:text-blue-600 transition-colors">
+                    Blog
+                </a>
+
+            </nav>
+
+            <!-- Hamburger -->
+
+            <button id="hamburger"
+                class="md:hidden text-2xl text-slate-700 focus:outline-none"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false">
+
+                ☰
+
+            </button>
+
+        </div>
+
+
+        <!-- Mobile Navigation -->
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-300">
+
+            <nav class="flex flex-col gap-4 px-6 py-4 text-sm font-medium text-slate-600">
+
+                <a href="index.html" class="hover:text-blue-600">Home</a>
+
+                <a href="about.html" class="hover:text-blue-600">About</a>
+
+                <a href="#services" class="hover:text-blue-600">Services</a>
+
+                <a href="blog.html" class="hover:text-blue-600">Blog</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="max-w-6xl mx-auto px-6 py-16">
+
+        <article class="bg-white p-6 md:p-10 rounded-lg shadow-md">
+
+            <!-- ARTICLE HEADER -->
+
+            <header class="mb-12">
+
+                <a href="blog.html"
+                    class="inline-block text-sm font-semibold tracking-wide text-blue-600 uppercase mb-3 hover:underline">
+
+                    ← Back to Blog
+
+                </a>
+
+                <p class="text-sm text-slate-500 mb-3">
+                    Design
+                </p>
+
+                <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+
+                    Why Typography Matters More Than You Think
+
+                </h1>
+
+                <p class="text-lg text-slate-500 leading-relaxed mb-4">
+
+                    Good typography is invisible. Bad typography is everywhere.
+
+                </p>
+
+                <p class="text-sm text-slate-400">
+                    By Saheed Ibrahim
+                </p>
+
+            </header>
+
+
+            <!-- ARTICLE BODY -->
+
+            <div class="space-y-6 text-base leading-relaxed text-slate-700">
+
+                <p>
+                    When it comes to design, typography is often overlooked.
+                    However, it plays a crucial role in creating a visually
+                    appealing and user-friendly experience.
+                </p>
+
+
+                <h2 class="text-2xl font-bold text-slate-900 pt-6">
+
+                    The Invisible Craft
+
+                </h2>
+
+                <p>
+                    Good typography does not announce itself.
+                    It quietly helps readers understand information without
+                    struggling to read the content.
+                </p>
+
+
+                <!-- BLOCKQUOTE -->
+
+                <blockquote class="border-l-4 border-blue-500 pl-4 italic text-lg text-slate-600 my-8">
+
+                    "Typography is the craft of endowing human language
+                    with a durable visual form."
+
+                    <footer class="text-sm text-slate-400 mt-2 not-italic">
+                        — Saheed Ibrahim
+                    </footer>
+
+                </blockquote>
+
+
+                <h2 class="text-2xl font-bold text-slate-900 pt-6">
+
+                    Practical Rules
+
+                </h2>
+
+                <p>
+                    Keep your body text readable. Avoid using font sizes
+                    that are too small or too large. Choose a comfortable
+                    line height to make reading easier.
+                </p>
+
+                <p>
+                    Tailwind gives you the tools to apply these rules.
+                    You can control font size, font weight, line height,
+                    letter spacing and text colour using utility classes.
+                </p>
+
+            </div>
+
+        </article>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+     <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>

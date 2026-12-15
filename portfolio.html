@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="android-chrome-512x512.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <title>Portfolio — JEMARS Studio</title>
+    <meta
+      name="description"
+      content="Explore how JEMARS Studio partners with ambitious teams to craft high-converting web platforms, design systems, and cloud applications."
+    />
+  </head>
+  <body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+      <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-3">
+         <a href="index.html" class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-slate-900">
+          <img src="bria-rmbg3-cutout.png" alt="JEMARS Studio Logo" class="h-15 w-auto rounded object-contain" />
+
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <a href="index.html" class="transition-colors hover:text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" class="transition-colors hover:text-violet-700">Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="portfolio.html" aria-current="page" class="font-semibold text-violet-700 underline decoration-2 underline-offset-8">Portfolio</a>
+          <a href="contact.html" class="transition-colors hover:text-violet-700">Contact</a>
+        </nav>
+
+        <button
+          id="hamburger"
+          type="button"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+          class="md:hidden cursor-pointer text-2xl text-slate-700 transition-colors hover:text-violet-700 focus:outline-none"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+        <nav aria-label="Mobile Navigation" class="flex flex-col px-6 py-4 gap-3 text-sm font-medium text-slate-600">
+          <a href="index.html" class="transition-colors hover:text-violet-700">Home</a>
+          <a href="about.html" class="transition-colors hover:text-violet-700">About</a>
+          <a href="blog.html" class="transition-colors hover:text-violet-700">Blog</a>
+          <a href="index.html#services" class="transition-colors hover:text-violet-700">Services</a>
+          <a href="portfolio.html" aria-current="page" class="font-semibold text-violet-700">Portfolio</a>
+          <a href="contact.html" class="transition-colors hover:text-violet-700">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="brand-hero-about border-b border-slate-200 py-16 px-6 text-center">
+      <div class="max-w-6xl mx-auto">
+        <p class="text-xs font-bold uppercase tracking-widest text-violet-700 mb-3">
+          Selected Works
+        </p>
+        <h1 class="text-3xl font-extrabold tracking-tight text-violet-950 sm:text-5xl">
+          Digital Products Built for Scale
+        </h1>
+        <p class="mx-auto mt-4 max-w-2xl text-base text-slate-600 leading-relaxed">
+          Explore how JEMARS Studio partners with ambitious teams to craft high-converting web platforms, design systems, and cloud applications.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-6 py-16">
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Project 1 -->
+        <article class="card group overflow-hidden p-0 transition-all duration-300 hover:-translate-y-1 hover:border-violet-300 hover:shadow-[0_12px_30px_-10px_rgba(109,40,217,0.3)]">
+          <div class="relative min-h-[210px] overflow-hidden bg-gradient-to-br from-violet-600 to-indigo-700 p-6 flex items-end">
+            <img src="./project-images/Screenshot (45).png" alt="">
+            <span class="rounded-full bg-white/20 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">FinTech</span>
+          </div>
+          <div class="p-6">
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-violet-700 transition-colors">
+              PayPulse Analytics
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Real-time merchant cash-flow dashboard with automated invoicing and multi-currency reconciliation.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded bg-violet-50 px-2.5 py-1 text-xs font-medium text-violet-700">Tailwind CSS</span>
+              <span class="rounded bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card group overflow-hidden p-0 transition-all duration-300 hover:-translate-y-1 hover:border-violet-300 hover:shadow-[0_12px_30px_-10px_rgba(109,40,217,0.3)]">
+          <div class="relative min-h-[210px] overflow-hidden bg-gradient-to-br from-emerald-500 to-teal-700 p-6 flex items-end">
+            <img src="./project-images/Screenshot (46).png" alt="">
+            <span class="rounded-full bg-white/20 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">E-Commerce</span>
+          </div>
+          <div class="p-6">
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-violet-700 transition-colors">
+              Verdant Market
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Headless storefront for organic produce delivery featuring instant cart state and route optimization.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded bg-violet-50 px-2.5 py-1 text-xs font-medium text-violet-700">UI/UX</span>
+              <span class="rounded bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">REST API</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card group overflow-hidden p-0 transition-all duration-300 hover:-translate-y-1 hover:border-violet-300 hover:shadow-[0_12px_30px_-10px_rgba(109,40,217,0.3)]">
+          <div class="relative min-h-[210px] overflow-hidden bg-gradient-to-br from-amber-500 to-orange-600 p-6 flex items-end">
+            <img src="./project-images/Screenshot (47).png" alt="">
+            <span class="rounded-full bg-white/20 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">EdTech</span>
+          </div>
+          <div class="p-6">
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-violet-700 transition-colors">
+              ScholarGrid LMS
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Collaborative university portal supporting interactive coding sandboxes and automated grading workflows.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded bg-violet-50 px-2.5 py-1 text-xs font-medium text-violet-700">Design System</span>
+              <span class="rounded bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Accessibility</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="card group overflow-hidden p-0 transition-all duration-300 hover:-translate-y-1 hover:border-violet-300 hover:shadow-[0_12px_30px_-10px_rgba(109,40,217,0.3)]">
+          <div class="relative min-h-[210px] overflow-hidden bg-gradient-to-br from-purple-600 to-pink-600 p-6 flex items-end">
+            <img src="./project-images/Screenshot (49).png" alt="">
+            <span class="rounded-full bg-white/20 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">SaaS</span>
+          </div>
+          <div class="p-6">
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-violet-700 transition-colors">
+              FlowSync Studio
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Visual workflow automation builder enabling product teams to connect webhooks without writing boilerplate.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded bg-violet-50 px-2.5 py-1 text-xs font-medium text-violet-700">Grid Architecture</span>
+              <span class="rounded bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Dark UI</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="card group overflow-hidden p-0 transition-all duration-300 hover:-translate-y-1 hover:border-violet-300 hover:shadow-[0_12px_30px_-10px_rgba(109,40,217,0.3)]">
+          <div class="relative min-h-[210px] overflow-hidden bg-gradient-to-br from-fuchsia-600 to-violet-800 p-6 flex items-end">
+            <img src="./project-images/Screenshot (48).png" alt="">
+            <span class="rounded-full bg-white/20 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">HealthTech</span>
+          </div>
+          <div class="p-6">
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-violet-700 transition-colors">
+              CareTrack Diagnostics
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Patient appointment scheduling and lab surveillance interface designed for low-bandwidth clinic environments.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded bg-violet-50 px-2.5 py-1 text-xs font-medium text-violet-700">PWA</span>
+              <span class="rounded bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Performance</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="card group overflow-hidden p-0 transition-all duration-300 hover:-translate-y-1 hover:border-violet-300 hover:shadow-[0_12px_30px_-10px_rgba(109,40,217,0.3)]">
+          <div class="relative min-h-[210px] overflow-hidden bg-gradient-to-br from-rose-500 to-red-700 p-6 flex items-end">
+            <img src="./project-images/Screenshot (50).png" alt="" class="w-full border border-amber-500">
+            <span class="rounded-full bg-white/20 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">Logistics</span>
+          </div>
+          <div class="p-6">
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-violet-700 transition-colors">
+              FleetCore Dispatch
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Live GPS telemetry and driver manifest tracker with high-contrast night mode for late-shift operators.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded bg-violet-50 px-2.5 py-1 text-xs font-medium text-violet-700">Tailwind CSS</span>
+              <span class="rounded bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Responsive</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+
+
+    <button
+      id="back-to-top"
+      type="button"
+      aria-label="Back to top"
+      class="hidden backToTop"
+    >
+      ↑
+    </button>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
