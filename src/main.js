@@ -112,9 +112,3 @@ if (form) {
 
   updateStep();
 }
-
-function deleteTask(index) {
-    tasks.splice(index, 1);
-
-    displayTasks();
-}
