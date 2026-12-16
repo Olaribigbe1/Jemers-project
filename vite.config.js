@@ -5,18 +5,12 @@ import { resolve } from 'path'
 
 export default defineConfig({
   plugins: [tailwindcss()],
-
-  // server: {
-  //   open: true
-  // },
-
   build: {
     rollupOptions: {
       input: {
         main: resolve(__dirname, 'index.html'),
         about: resolve(__dirname, 'about.html'),
         contact: resolve(__dirname, 'contact.html'),
-        services: resolve(__dirname, 'services.html'),
         portfolio: resolve(__dirname, 'portfolio.html'),
         blog: resolve(__dirname, 'blog.html'),
         blog_post1: resolve(__dirname, 'blog-post.html'),
@@ -25,7 +19,7 @@ export default defineConfig({
         blog_post4: resolve(__dirname, 'blog-post4.html'),
         blog_post5: resolve(__dirname, 'blog-post5.html'),
         blog_post6: resolve(__dirname, 'blog-post6.html'),
-        components: resolve(__dirname, 'components.html'),
+        components: resolve(__dirname, 'component.html'),
       },
     },
   },
